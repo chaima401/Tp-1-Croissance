@@ -1,4 +1,4 @@
-# TP 1 — Croissance bactérienne et température
+# TP 1 — Croissance et température (version B)
 
 *Auteurs :* Behilil Insaf Chaima — Master Biochimie, USTO-MB
 
